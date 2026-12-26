@@ -21,7 +21,6 @@ Stores team information.
 - Country
 
 2. Players
-
 Stores player information.
 
 - Player ID
@@ -30,7 +29,6 @@ Stores player information.
 - Role
 
 3. Matches
-
 Stores match information.
 
 - Match ID
