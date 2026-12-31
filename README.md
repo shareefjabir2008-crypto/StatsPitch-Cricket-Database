@@ -4,7 +4,7 @@
 
 StatsPitch is a SQL database project based on Indian Premier League (IPL) cricket data.
 
-The project focuses on organising cricket match information, player details, team information and ball-by-ball delivery records into a structured SQLite database.
+The project organises cricket match information, player details, team information and ball-by-ball delivery records into a structured SQLite database.
 
 The goal is to practise SQL and understand how relational databases can be used to analyse real-world cricket data.
 
@@ -22,11 +22,9 @@ The goal is to practise SQL and understand how relational databases can be used 
 - SQLite
 - DB Browser for SQLite
 - SQL
-- Kaggle IPL dataset
+- Kaggle IPL Dataset
 
 🗄️ Database Structure
-
-The project contains four main tables:
 
 Table| Description
 teams| Team information
@@ -68,6 +66,24 @@ Deliveries| 260,920
 7. Compared match counts across seasons.
 8. Filtered teams based on total runs using HAVING.
 
+📸 Project Screenshots
+
+Database Summary
+
+"Database Summary" (screenshots/database_summary.png)
+
+Matches Played by Each Team
+
+"Matches by Team" (screenshots/matches_by_team.png)
+
+Total Runs by Team
+
+"Team Total Runs" (screenshots/team_total_runs.png)
+
+Batter Total Runs
+
+"Batter Total Runs" (screenshots/batter_total_runs.png)
+
 📁 Project Files
 
 - "README.md" – Project documentation
@@ -75,6 +91,7 @@ Deliveries| 260,920
 - "queries.sql" – SQL analysis queries
 - "seed.sql" – SQL data setup
 - "Week2_StatsPitch.sqbpro" – DB Browser project file
+- "screenshots/" – SQL query result screenshots
 
 📚 Learning Outcomes
 
