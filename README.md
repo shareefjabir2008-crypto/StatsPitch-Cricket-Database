@@ -1,73 +1,89 @@
-StatsPitch – Cricket Stats Database
+🏏 StatsPitch – IPL Cricket Stats Database
 
-Project Overview
+📌 Project Overview
 
-StatsPitch is a cricket statistics database project developed using SQLite and SQL. It stores information about cricket teams, players, and matches.
+StatsPitch is a SQL database project based on Indian Premier League (IPL) cricket data.
 
-Project Objectives
+The project focuses on organising cricket match information, player details, team information and ball-by-ball delivery records into a structured SQLite database.
 
-- Create a cricket database using SQLite.
-- Store team, player, and match information.
-- Practise SQL queries to retrieve and analyse data.
-- Understand database design and relationships.
+The goal is to practise SQL and understand how relational databases can be used to analyse real-world cricket data.
 
-Database Tables
+🎯 Project Objectives
 
-1. Teams
-Stores team information.
+- Organise IPL data into relational database tables.
+- Clean inconsistent team names.
+- Establish relationships between tables using IDs.
+- Retrieve information using SQL JOIN operations.
+- Analyse team and player performance using aggregate functions.
+- Validate database records.
 
-- Team ID
-- Team Name
-- Country
-
-2. Players
-Stores player information.
-
-- Player ID
-- Player Name
-- Team ID
-- Role
-
-3. Matches
-Stores match information.
-
-- Match ID
-- Team 1 ID
-- Team 2 ID
-- Venue
-- Match Date
-
-Dataset
-
-- 4 Teams
-- 40 Players
-- 10 Matches
-
-Technologies Used
+🛠️ Tools & Technologies
 
 - SQLite
 - DB Browser for SQLite
 - SQL
-- GitHub
+- Kaggle IPL dataset
 
-SQL Concepts Practised
+🗄️ Database Structure
 
-- SELECT
-- WHERE
-- ORDER BY
-- COUNT()
-- MAX()
+The project contains four main tables:
+
+Table| Description
+teams| Team information
+players| Player information
+matches| Match details
+deliveries| Ball-by-ball data
+
+📊 Dataset Summary
+
+Data| Records
+Teams| 15
+Players| 733
+Matches| 1,095
+Deliveries| 260,920
+
+💻 SQL Concepts Practised
+
+- CREATE TABLE
 - INSERT INTO
+- UPDATE
+- SELECT
+- JOIN
+- LEFT JOIN
+- GROUP BY
+- HAVING
+- COUNT()
+- SUM()
+- ORDER BY
+- Data validation
 
-Project Files
+🔍 Analysis Performed
 
-- "schema.sql" – Creates database tables.
-- "seed.sql" – Inserts teams, players, and matches.
-- "queries.sql" – Contains SQL practice queries.
+1. Retrieved match details with team names and winners.
+2. Calculated total runs scored by each batter.
+3. Analysed total runs scored by each team.
+4. Counted bowler wickets.
+5. Counted matches played by each team.
+6. Analysed total runs by IPL team.
+7. Compared match counts across seasons.
+8. Filtered teams based on total runs using HAVING.
 
-Author:
+📁 Project Files
+
+- "README.md" – Project documentation
+- "schema.sql" – Database table structure
+- "queries.sql" – SQL analysis queries
+- "seed.sql" – SQL data setup
+- "Week2_StatsPitch.sqbpro" – DB Browser project file
+
+📚 Learning Outcomes
+
+Through this project, I practised relational database design, SQL queries, data cleaning, joins, aggregation and data validation.
+
+This project is part of my learning journey towards becoming a Data Analyst.
+
+👨‍💻 Author
+
 Jabir Shareef S
 
-Project Status
-
-Completed – SQL database creation, sample data insertion, and query practice.
+Aspiring Data Analyst | B.Sc. Computer Science – Data Science Student
